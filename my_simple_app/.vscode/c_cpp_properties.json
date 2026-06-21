@@ -1,0 +1,19 @@
+{
+    "configurations": [
+        {
+            "name": "Windows",
+            "includePath": [
+                "${workspaceFolder}/windows/flutter",
+                "${workspaceFolder}/windows/flutter/include",
+                "C:/src/flutter/bin/cache/artifacts/engine/windows/flutter/include",
+                "${workspaceFolder}/**"
+            ],
+            "defines": [],
+            "intelliSenseMode": "windows-msvc-x64",
+            "compilerPath": "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.36.32532/bin/Hostx64/x64/cl.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++17"
+        }
+    ],
+    "version": 4
+}
